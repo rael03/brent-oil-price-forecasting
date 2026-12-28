@@ -19,7 +19,7 @@ library(xts)
 library(data.table)
 library(dplyr)
 
-#Import air-usa data--------------------
+#Import oil_data data--------------------
 data <- rename(oil_data, date = observation_date, price = WCOILBRENTEU)
 View(data)
 
